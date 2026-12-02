@@ -23,6 +23,8 @@ const DEFAULT_RULES = [
 	{ pattern: 'logs/**', policy: 'ignore' },
 	{ pattern: 'crash-reports/**', policy: 'ignore' },
 	{ pattern: 'backups/**', policy: 'ignore' },
+	{ pattern: 'xaero/**', policy: 'ignore' },
+	{ pattern: 'xaero*/**', policy: 'ignore' },
 	{ pattern: 'xaerowaypoints/**', policy: 'ignore' },
 	{ pattern: 'xaeroworldmap/**', policy: 'ignore' },
 	{ pattern: 'schematics/**', policy: 'ignore' },
